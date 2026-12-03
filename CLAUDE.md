@@ -2,6 +2,8 @@
 
 Monitoring and observability stack for the Flashcastr microservices pipeline.
 
+**Not deployed.** The Railway `Grafana`, `Prometheus` and `Loki` services and their volumes were deleted on 2026-12-03, and `grafana.flashcastr.app` no longer resolves. The pipeline services no longer set `LOKI_URL`. This repo is kept so the stack and its six dashboards can be brought back; everything below describes how it ran.
+
 ## Architecture
 
 ```

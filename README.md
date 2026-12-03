@@ -1,5 +1,7 @@
 # Flashcastr Grafana Stack
 
+> **Not deployed.** The Railway services for this stack were deleted on 2026-12-03. The repo is kept for reference and for `docker-compose` use.
+
 Monitoring and observability stack for the Flashcastr microservices pipeline. Deploys Prometheus, Loki, and Grafana for metrics, logs, and dashboards.
 
 ## Services Monitored
